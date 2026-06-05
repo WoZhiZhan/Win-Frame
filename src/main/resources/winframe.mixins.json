@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.wzz.winframe.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "winframe.refmap.json",
+  "mixins": [],
+  "client": [
+    "GameRendererMixin",
+    "GuiMixin",
+    "IItemInHandRendererMixin",
+    "IMouseHandlerMixin",
+    "ItemFrameRendererMixin",
+    "ItemInHandRendererMixin",
+    "KeyboardHandlerMixin",
+    "MinecraftMixin",
+    "MouseHandlerMixin",
+    "PauseScreenMixin",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
